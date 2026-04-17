@@ -4,6 +4,8 @@ version = "0.1.0"
 edition = "2024"
 license = "GPL-3.0-or-later"
 description = "Rust implementation of the XISF 1.0 image serialization format"
+repository = "https://github.com/devDucks/rxisf"
+readme = "README.md"
 
 [dependencies]
 thiserror = "2"
