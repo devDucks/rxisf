@@ -1,0 +1,19 @@
+[package]
+name = "rxisf"
+version = "0.1.0"
+edition = "2024"
+license = "GPL-3.0-or-later"
+description = "Rust implementation of the XISF 1.0 image serialization format"
+
+[dependencies]
+thiserror = "2"
+quick-xml = "0.37"
+base64 = "0.22"
+flate2 = "1"
+lz4_flex = "0.11"
+sha1 = "0.10"
+sha2 = "0.10"
+sha3 = "0.10"
+
+[dev-dependencies]
+tempfile = "3.27.0"
